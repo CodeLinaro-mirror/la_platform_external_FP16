@@ -34,6 +34,7 @@ cc_library_headers {
     export_include_dirs: ["include"],
     host_supported: true,
     vendor_available: true,
+    product_available: true,
     sdk_version: "current",
     min_sdk_version: "30",
     apex_available: [
